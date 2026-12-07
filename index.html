@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#e9f3ff">
 <title>戦略MG 記帳アプリ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
@@ -12,8 +14,8 @@
    PICTURE: ホームは盤の上をチップが動くアニメ。決算はお金の流れ帯グラフと「持ち物と借り」の積み木
    COLOUR and TYPE: 白地、空色 #2f8cff、お日さま #ffc21a、若草 #1fb47a、いちご #ff4d5e。M PLUS Rounded 1c
    LAYOUT: 片手操作。上に残高、下に4タブ、入力は下から出るシート */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111827);--ink:light-dark(#1e2433,#eef2f8);--sub:light-dark(#6a7283,#9aa3b5);--line:light-dark(#e7eaf0,#2a3344);--card:light-dark(#f4f7fb,#1a2232);--sky:#2f8cff;--skyl:light-dark(#e9f3ff,#16263f);--sun:#ffc21a;--grass:#1fb47a;--red:#ff4d5e;--ok:light-dark(#0f9a63,#3fd497)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#fff,#111827);--ink:light-dark(#1e2433,#eef2f8);--sub:light-dark(#6a7283,#9aa3b5);--line:light-dark(#e7eaf0,#2a3344);--card:light-dark(#f4f7fb,#1a2232);--sky:#2f8cff;--skyl:light-dark(#e9f3ff,#16263f);--sun:#ffc21a;--grass:#1fb47a;--red:#ff4d5e;--ok:light-dark(#0f9a63,#3fd497)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "M PLUS Rounded 1c",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
 body.homeon{padding-bottom:0}
@@ -278,8 +280,6 @@ label.f input::placeholder{color:var(--sub);font-weight:400}
 .hints{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .hints li{background:#fff8e1;border-radius:14px;padding:12px 14px;font-size:15px;color:#4a3b00}
 .hints li b{display:block;font-size:15px;color:#7a5a00;margin-bottom:2px}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hints li{background:#2c2610;color:#f1e3b0}:root:not([data-theme=light]) .hints li b{color:#ffd970}}
-:root[data-theme=dark] .hints li{background:#2c2610;color:#f1e3b0}:root[data-theme=dark] .hints li b{color:#ffd970}
 details.more{margin-top:22px;border:2px solid var(--line);border-radius:16px;padding:0 14px}
 details.more>summary{min-height:54px;display:flex;align-items:center;font-weight:800;cursor:pointer}
 details.more h3{margin:18px 0 2px}
